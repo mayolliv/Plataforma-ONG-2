@@ -1,0 +1,31 @@
+body {
+  font-family: var(--font-family-base);
+  background: var(--neutral-900);
+  color: var(--neutral-100);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+/* GRID 12 COLUNAS */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--gutter);
+}
+
+/* Hero */
+.hero {
+  padding: 140px 0 100px;
+  background: var(--gradient-primary);
+  color: white;
+}
+.hero-inner {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--gutter);
+}

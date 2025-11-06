@@ -1,0 +1,27 @@
+.site-header {
+  position: fixed;
+  width: 100%;
+  backdrop-filter: var(--glass-blur);
+  background: rgba(20,20,30,0.45);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.nav-list {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-item:hover .dropdown {
+  display: block;
+}
+
+.hamburger {
+  display: none;
+}
+
+@media(max-width:768px) {
+  .hamburger {
+    display: block;
+  }
+}

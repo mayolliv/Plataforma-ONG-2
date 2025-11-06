@@ -1,0 +1,27 @@
+.field {
+  position: relative;
+}
+.field input {
+  width: 100%;
+  padding: 20px 14px 8px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--neutral-700);
+  background: var(--glass-bg);
+  color: white;
+  backdrop-filter: var(--glass-blur);
+  transition: 0.25s;
+}
+.field label {
+  position: absolute;
+  left: 14px;
+  top: 16px;
+  color: var(--neutral-300);
+  pointer-events: none;
+  transition: 0.2s;
+}
+.field input:focus + label,
+.field input:not(:placeholder-shown) + label {
+  top: 4px;
+  font-size: 12px;
+  color: var(--color-accent-500);
+}
